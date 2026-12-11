@@ -1,5 +1,5 @@
 <a href="https://patodev.com.br">
-  <img alt="patodev: software sob medida para o seu negócio crescer. Sistemas web, desktop, mobile, sites e e-commerce." src="./assets/hero.png" width="100%">
+  <img alt="Patodev: software sob medida para o seu negócio crescer. Sistemas web, desktop, mobile, sites e e-commerce." src="./assets/hero.png" width="100%">
 </a>
 
 <br><br>
@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img alt="Por que a patodev: sob medida, código limpo, transparência e parceria de longo prazo." src="./assets/diferenciais.png" width="100%">
+<img alt="Por que a Patodev: sob medida, código limpo, transparência e parceria de longo prazo." src="./assets/diferenciais.png" width="100%">
 
 <br><br>
 
